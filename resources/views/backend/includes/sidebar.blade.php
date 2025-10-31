@@ -8,9 +8,9 @@ $notifications_latest = optional($notifications)->take(5);
     <div class="sidebar-header border-bottom">
         <div class="sidebar-brand d-sm-flex justify-content-center">
             <a href="/">
-                <img class="sidebar-brand-full" src="{{ asset('img/JOGJACARE-blue.png') }}" alt="{{ app_name() }}"
+                <img class="sidebar-brand-full" src="{{ asset('img/logo terbaru/newlogo(withtext).png') }}" alt="J-FAST"
                     height="46">
-                <img class="sidebar-brand-narrow" src="{{ asset('img/logo-square.jpg') }}" alt="{{ app_name() }}"
+                <img class="sidebar-brand-narrow" src="{{ asset('img/logo terbaru/newlogo(logoonly).png') }}" alt="J-FAST"
                     height="46">
             </a>
         </div>

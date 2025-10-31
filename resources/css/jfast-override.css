@@ -1,0 +1,118 @@
+/* J-FAST Color Override - Force all blue colors to J-FAST green */
+
+/* Universal blue color override */
+[class*="text-blue"] {
+    color: #2B6D59 !important;
+}
+
+[class*="bg-blue"] {
+    background-color: #2B6D59 !important;
+}
+
+[class*="border-blue"] {
+    border-color: #2B6D59 !important;
+}
+
+/* Universal indigo color override */
+[class*="text-indigo"] {
+    color: #2B6D59 !important;
+}
+
+[class*="bg-indigo"] {
+    background-color: #2B6D59 !important;
+}
+
+[class*="border-indigo"] {
+    border-color: #2B6D59 !important;
+}
+
+/* Specific blue shades to J-FAST colors */
+.text-blue-100 { color: #A0D9B1 !important; }
+.text-blue-200 { color: rgba(43, 109, 89, 0.7) !important; }
+.text-blue-300 { color: rgba(43, 109, 89, 0.8) !important; }
+.text-blue-400 { color: #3E8E72 !important; }
+.text-blue-500 { color: #2B6D59 !important; }
+.text-blue-600 { color: #2B6D59 !important; }
+.text-blue-700 { color: #2B6D59 !important; }
+.text-blue-800 { color: #2B6D59 !important; }
+.text-blue-900 { color: #2B6D59 !important; }
+
+.bg-blue-50 { background-color: #F3F4F6 !important; }
+.bg-blue-100 { background-color: #A0D9B1 !important; }
+.bg-blue-200 { background-color: rgba(43, 109, 89, 0.2) !important; }
+.bg-blue-300 { background-color: rgba(43, 109, 89, 0.3) !important; }
+.bg-blue-400 { background-color: #3E8E72 !important; }
+.bg-blue-500 { background-color: #2B6D59 !important; }
+.bg-blue-600 { background-color: #2B6D59 !important; }
+.bg-blue-700 { background-color: #2B6D59 !important; }
+.bg-blue-800 { background-color: #2B6D59 !important; }
+.bg-blue-900 { background-color: #2B6D59 !important; }
+
+.border-blue-100 { border-color: #F3F4F6 !important; }
+.border-blue-200 { border-color: rgba(43, 109, 89, 0.2) !important; }
+.border-blue-300 { border-color: rgba(43, 109, 89, 0.3) !important; }
+.border-blue-400 { border-color: #3E8E72 !important; }
+.border-blue-500 { border-color: #2B6D59 !important; }
+.border-blue-600 { border-color: #2B6D59 !important; }
+.border-blue-700 { border-color: #2B6D59 !important; }
+.border-blue-800 { border-color: #2B6D59 !important; }
+.border-blue-900 { border-color: #2B6D59 !important; }
+
+/* Hover states */
+.hover\:text-blue-500:hover { color: #2B6D59 !important; }
+.hover\:text-blue-600:hover { color: #2B6D59 !important; }
+.hover\:bg-blue-500:hover { background-color: #3E8E72 !important; }
+.hover\:bg-blue-600:hover { background-color: #3E8E72 !important; }
+.hover\:bg-blue-50:hover { background-color: #F3F4F6 !important; }
+
+/* Dark mode variants */
+.dark\:text-blue-300 { color: #F3F4F6 !important; }
+.dark\:text-blue-400 { color: #3E8E72 !important; }
+.dark\:bg-blue-800 { background-color: rgba(43, 109, 89, 0.8) !important; }
+.dark\:bg-blue-900 { background-color: rgba(43, 109, 89, 0.9) !important; }
+
+/* Focus states */
+.focus\:ring-blue-500:focus { --tw-ring-color: #2B6D59 !important; }
+.focus\:border-blue-500:focus { border-color: #2B6D59 !important; }
+
+/* Opacity variants */
+.bg-blue-800\/30 { background-color: rgba(43, 109, 89, 0.3) !important; }
+.bg-blue-900\/30 { background-color: rgba(43, 109, 89, 0.3) !important; }
+.dark\:bg-blue-800\/30 { background-color: rgba(43, 109, 89, 0.3) !important; }
+.dark\:bg-blue-900\/30 { background-color: rgba(43, 109, 89, 0.3) !important; }
+
+/* Additional overrides for specific components */
+.text-blue-200 { color: rgba(243, 244, 246, 0.8) !important; }
+.hover\:text-opacity-75:hover { opacity: 0.75 !important; }
+
+/* Navigation active states */
+.nav-active,
+.active {
+    color: #2B6D59 !important;
+    border-color: #2B6D59 !important;
+}
+
+/* Button overrides */
+button[class*="blue"],
+a[class*="blue"] {
+    background-color: #2B6D59 !important;
+    color: white !important;
+}
+
+button[class*="blue"]:hover,
+a[class*="blue"]:hover {
+    background-color: #3E8E72 !important;
+}
+
+/* Social media and external links */
+a[href*="instagram"],
+a[href*="facebook"],
+a[href*="twitter"] {
+    color: #2B6D59 !important;
+}
+
+a[href*="instagram"]:hover,
+a[href*="facebook"]:hover,
+a[href*="twitter"]:hover {
+    color: #3E8E72 !important;
+}

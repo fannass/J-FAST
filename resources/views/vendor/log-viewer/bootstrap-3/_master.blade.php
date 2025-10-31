@@ -316,12 +316,12 @@
     </main>
 
     {{-- Footer --}}
-    <footer class="main-footer">
+    <footer class="main-footer site-footer">
         <div class="container">
-            <p class="text-muted pull-left">
-                LogViewer - <span class="label label-info">version {{ log_viewer()->version() }}</span>
+            <p class="pull-left text-muted">
+                LogViewer - <span class="label">version {{ log_viewer()->version() }}</span>
             </p>
-            <p class="text-muted pull-right">
+            <p class="pull-right text-muted">
                 Created with <i class="fa fa-heart"></i> by ARCANEDEV <sup>&copy;</sup>
             </p>
         </div>

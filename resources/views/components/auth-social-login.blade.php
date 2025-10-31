@@ -6,7 +6,7 @@
 
     <div class="pb-4 text-center">
         @if(env('FACEBOOK_ACTIVE'))
-        <x-button-a href="{{route('social.login', 'facebook')}}" class="bg-blue-600 hover:bg-blue-700">
+        <x-button-a href="{{route('social.login', 'facebook')}}" class="bg-jfast-primary hover:bg-jfast-secondary">
             <span class="">Facebook</span>
         </x-button-a>
         @endif

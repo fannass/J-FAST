@@ -1,8 +1,8 @@
 // Custom Chatbot Widget Manual dengan Improvisasi UX & Fitur
 (function() {
     // Warna utama (mengikuti header web)
-    const mainColor = '#00213a';
-    const accentColor = '#009cff';
+    const mainColor = '#1A3D2E';
+    const accentColor = '#2B6D59';
     const botAvatar = '<span style="background:'+accentColor+';border-radius:50%;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;margin-right:6px;"><img src="https://img.icons8.com/parakeet-line/96/chatbot.png" alt="bot" style="width:22px;height:22px;display:block;"></span>';
     const userAvatar = '<span style="background:'+mainColor+';color:#fff;border-radius:50%;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-size:1.1rem;margin-left:6px;">🧑</span>';
 
@@ -32,7 +32,7 @@
     #custom-chatbot-header {
         background: ${mainColor}; color: #fff; padding: 12px 16px; font-weight: 600;
         display: flex; justify-content: space-between; align-items: center; font-size: 1.08rem;
-        border-bottom: 1px solid #e0e0e0;
+        border-bottom: 1px solid #2B6D59;
     }
     #custom-chatbot-header .header-left {
         display: flex; align-items: center; gap: 10px;
@@ -63,7 +63,7 @@
     }
     #custom-chatbot-reset:hover { background: ${accentColor}; color: #fff; }
     #custom-chatbot-body {
-        flex: 1 1 0%; padding: 12px 8px 8px; overflow-y: auto; background: #f7fafd;
+        flex: 1 1 0%; padding: 12px 8px 8px; overflow-y: auto; background: #f5fbf6;
         display: flex; flex-direction: column;
         max-height: 60vh;
     }
@@ -77,9 +77,9 @@
     .custom-chatbot-msg.user { justify-content: flex-end; }
     .custom-chatbot-bubble {
         display: inline-block; padding: 9px 15px; border-radius: 15px; max-width: 80%;
-        background: #f1f1f1; color: #333; font-size: 1.01rem;
+        background: #e8f5e9; color: #1A3D2E; font-size: 1.01rem;
         transition: background 0.2s, color 0.2s;
-        box-shadow: 0 1px 4px #00213a11;
+        box-shadow: 0 1px 4px #1A3D2E20;
     }
     .custom-chatbot-msg.user .custom-chatbot-bubble {
         background: ${accentColor}; color: #fff;
@@ -129,13 +129,13 @@
         100% { transform: translateY(-8px); }
     }
     #custom-chatbot-form {
-        display: flex; border-top: 1px solid #e0e0e0; background: #fff; padding: 10px 10px 10px 10px;
+        display: flex; border-top: 1px solid #2B6D59; background: #fff; padding: 10px 10px 10px 10px;
         position: sticky; bottom: 0; z-index: 2;
     }
     #custom-chatbot-input {
-        flex: 1; border: 1px solid #e0e0e0; border-radius: 14px; padding: 14px 14px; font-size: 1.13rem;
+        flex: 1; border: 1px solid #2B6D59; border-radius: 14px; padding: 14px 14px; font-size: 1.13rem;
         outline: none; margin-right: 7px;
-        background: #f7fafd;
+        background: #f5fbf6;
     }
     #custom-chatbot-send {
         background: ${accentColor}; color: #fff; border: none; border-radius: 14px; padding: 14px 22px; font-size: 1.13rem; cursor: pointer;
@@ -159,9 +159,9 @@
         to { opacity: 1; transform: translateY(0); }
     }
     .custom-chatbot-msg.bot .custom-chatbot-bubble {
-        background: #f3f3f5;
-        color: #222;
-        box-shadow: 0 1px 6px #00213a10;
+        background: #c8e6c9;
+        color: #1A3D2E;
+        box-shadow: 0 1px 6px #1A3D2E20;
     }
     /* Responsive improvements */
     @media (max-width: 600px) {
@@ -330,7 +330,7 @@
     win.id = 'custom-chatbot-window';
     win.innerHTML = `
         <div id="custom-chatbot-header">
-            <span class="header-left"><img src="/img/favicon.png" alt="JogjaCare Logo"><span class="header-title">CareNavigator<br><span style='font-weight:400;font-size:0.92em;opacity:0.8;'>Your Medical Tourism Assistant</span></span></span>
+            <span class="header-left"><img src="/img/logo terbaru/newlogo(logoonly).png" alt="J-FAST Logo"><span class="header-title">J-FAST Navigator<br><span style='font-weight:400;font-size:0.92em;opacity:0.8;'>Your Medical Tourism Assistant</span></span></span>
             <span class="header-actions">
                 <button id="custom-chatbot-reset" title="Start a new search">&#8635;</button>
                 <span id="custom-chatbot-close">&times;</span>

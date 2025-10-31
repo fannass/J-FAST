@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/396987/82162573-6940f500-98c7-11ea-974e-888b4f866c74.jpg" alt="JogjaCare Logo" width="230">
+  <img src="public/img/logo terbaru/newlogo(withtext&desc).png" alt="J-FAST Logo" width="300">
 </p>
 
-<h1 align="center" style="font-size:2.8rem;letter-spacing:1px;">JogjaCare</h1>
+<h1 align="center" style="font-size:2.8rem;letter-spacing:1px;">J-FAST</h1>
+<h2 align="center" style="font-size:1.8rem;color:#2B6D59;">Jogja Fastabiqul Khairat</h2>
 <p align="center" style="font-size:1.3rem;">
-  <b>✨ One-Stop Health & Tourism Platform for Yogyakarta ✨</b><br>
-  <i>Semua Kebutuhan Wisata & Kesehatan Anda di Jogja, Dalam Satu Genggaman</i>
+  <b>✨ Layanan Informasi Perawatan dan Relaksasi Berbasis Web di Yogyakarta ✨</b><br>
+  <i>Mengusung semangat Fastabiqul Khairat untuk kebaikan melalui inovasi digital dan kesehatan holistik</i>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@
 
 ## 🩺 Deskripsi
 
-**JogjaCare** adalah platform digital inovatif yang mengintegrasikan informasi layanan kesehatan dan pariwisata di Yogyakarta. Dengan UI modern, chatbot pintar, dan direktori lengkap, JogjaCare hadir untuk membantu pengunjung dan warga lokal dalam menemukan fasilitas medis terbaik, konsultasi seputar kesehatan, hingga rekomendasi wisata dan budaya secara mudah dan cepat.
+**J-FAST (Jogja Fastabiqul Khairat)** adalah platform digital inovatif yang mengintegrasikan informasi layanan kesehatan dan pariwisata di Yogyakarta. Dengan UI modern, chatbot pintar, dan direktori lengkap, J-FAST hadir untuk membantu pengunjung dan warga lokal dalam menemukan fasilitas medis terbaik, konsultasi seputar kesehatan, hingga rekomendasi wisata dan budaya secara mudah dan cepat. Mengusung semangat Fastabiqul Khairat - berlomba dalam kebaikan melalui inovasi digital dan kesehatan holistik.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Health-First-2ecc71?style=for-the-badge&logo=heartbeat" />

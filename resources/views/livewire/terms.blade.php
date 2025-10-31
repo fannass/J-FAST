@@ -7,10 +7,10 @@
                 Welcome to {{ app_name() }}!
             </p>
             <p>
-                JogjaCare Team and <a href="https://psti.unisayogya.ac.id/"
+                J-FAST Team and <a href="https://psti.unisayogya.ac.id/"
                     target="_blank">contributors</a> built the {{ config('app.name') }} as
                 an Medical Tourism Website. This SERVICE is provided by
-                <a href="#" target="_blank">JogjaCare Team</a> at no cost and is intended for use as
+                <a href="#" target="_blank">J-FAST Team</a> at no cost and is intended for use as
                 is.
             </p>
             <p>

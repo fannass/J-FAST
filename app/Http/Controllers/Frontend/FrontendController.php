@@ -56,8 +56,5 @@ class FrontendController extends Controller
         return view('frontend.contact');
     }
 
-    public function partner()
-    {
-        return view('frontend.partner');
-    }
+
 }

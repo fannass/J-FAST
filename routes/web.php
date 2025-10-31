@@ -157,7 +157,6 @@ Route::group(['prefix' => 'laravel-filemanager', 'middleware' => ['web', 'auth',
 Route::get('/aboutus', [App\Http\Controllers\Frontend\FrontendController::class, 'aboutus'])->name('frontend.aboutus');
 Route::get('/contact', [App\Http\Controllers\Frontend\FrontendController::class, 'contact'])->name('frontend.contact');
 Route::post('/contact', [App\Http\Controllers\Frontend\ContactController::class, 'sendEmail'])->name('frontend.contact.send');
-Route::get('/partner', [App\Http\Controllers\Frontend\FrontendController::class, 'partner'])->name('frontend.partner');
 
 // ENV TEST ROUTE
 Route::get('/env-test', function() {

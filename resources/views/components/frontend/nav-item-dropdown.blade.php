@@ -3,7 +3,8 @@
 <li class="relative" x-data="{ open: false }" @click.away="open = false">
     <button
         @click="open = !open"
-        class="flex items-center justify-between w-full border-b-2 px-3 py-2 sm:py-1 sm:my-0 font-semibold transition duration-200 ease-in hover:border-gray-700 hover:opacity-75 {{ $active ? 'bg-gray-200 dark:bg-gray-700 rounded sm:bg-transparent sm:rounded-none dark:sm:bg-transparent dark:sm:rounded-none border-blue-500 text-blue-500 dark:text-blue-500 hover:opacity-75' : 'text-gray-800 dark:text-white border-transparent dark:border-transparent' }}"
+        class="flex items-center justify-between w-full border-b-2 px-3 py-2 sm:py-1 sm:my-0 font-semibold transition duration-200 ease-in hover:border-green-500 hover:opacity-100 {{ $active ? 'bg-green-100 dark:bg-green-700 rounded sm:bg-transparent sm:rounded-none dark:sm:bg-transparent dark:sm:rounded-none hover:opacity-100' : 'text-gray-800 dark:text-gray-200 border-transparent dark:border-transparent' }}"
+        style="{{ $active ? 'border-color: #2B6D59; color: #2B6D59;' : '' }}"
         type="button"
     >
         <span>{{ $title }}</span>
@@ -21,7 +22,7 @@
         x-transition:leave="transition ease-in duration-75"
         x-transition:leave-start="transform opacity-100 scale-100"
         x-transition:leave-end="transform opacity-0 scale-95"
-        class="absolute right-0 z-10 w-56 mt-2 origin-top-right bg-white divide-y divide-gray-100 rounded-md shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none dark:bg-gray-700 dark:divide-gray-600"
+        class="absolute right-0 z-10 w-56 mt-2 origin-top-right bg-white divide-y divide-gray-200 rounded-lg shadow-xl ring-1 ring-black ring-opacity-5 focus:outline-none dark:bg-gray-800 dark:divide-gray-700"
     >
         {{ $slot }}
     </div>

@@ -7,10 +7,11 @@
 <!-- Hero Section with Keraton Background -->
 <section class="relative h-[500px] overflow-hidden">
     <!-- Keraton Background -->
-    <div class="absolute inset-0">
+        <div class="absolute inset-0">
         <img class="w-full h-full object-cover" src="{{ asset('img/Wallpaper/wallpaperkeraton.jpg') }}" alt="Keraton Yogyakarta">
         <div class="absolute inset-0 bg-black bg-opacity-60"></div>
-        <div class="absolute inset-0 bg-gradient-to-r from-blue-600/80 via-blue-500/60 to-blue-700/80"></div>
+        <!-- use a neutral darker gradient overlay instead of brand-green gradient to avoid clash -->
+        <div class="absolute inset-0 bg-gradient-to-r from-black/30 via-transparent to-black/30"></div>
     </div>
     
     <!-- Content -->
@@ -48,19 +49,19 @@
                     <div class="grid grid-cols-2 gap-3 mb-6">
                         <div class="bg-white/10 backdrop-blur-sm rounded-lg p-3 text-center">
                             <div class="text-xl font-bold text-white">{{ $same_type_count }}</div>
-                            <div class="text-xs text-blue-200">@lang('Similar Facilities')</div>
+                            <div class="text-xs text-gray-200">@lang('Similar Facilities')</div>
                         </div>
                         <div class="bg-white/10 backdrop-blur-sm rounded-lg p-3 text-center">
                             <div class="text-xl font-bold text-white">{{ $total_care_facilities }}</div>
-                            <div class="text-xs text-blue-200">@lang('Total Facilities')</div>
+                            <div class="text-xs text-gray-200">@lang('Total Facilities')</div>
                         </div>
                     </div>
 
                     <div class="flex flex-col sm:flex-row gap-3">
-                        <a href="#details" class="bg-white text-blue-600 px-6 py-2 rounded-lg font-medium hover:bg-blue-50 transition duration-300 text-center text-sm">
+                        <a href="#details" class="bg-white text-jfast-primary px-6 py-2 rounded-lg font-medium hover:bg-gray-50 transition duration-300 text-center text-sm">
                             <i class="fas fa-info-circle mr-2"></i>@lang('Read Details')
                         </a>
-                        <a href="{{ route('frontend.medicalcares.index') }}" class="border border-white text-white px-6 py-2 rounded-lg font-medium hover:bg-white hover:text-blue-600 transition duration-300 text-center text-sm">
+                        <a href="{{ route('frontend.medicalcares.index') }}" class="border border-white text-white px-6 py-2 rounded-lg font-medium hover:bg-white hover:text-jfast-primary transition duration-300 text-center text-sm">
                             <i class="fas fa-list mr-2"></i>@lang('View All')
                         </a>
                     </div>
@@ -170,9 +171,9 @@
                 <!-- Sidebar -->
                 <div class="space-y-6">
                     <!-- Quick Info Card -->
-                    <div class="bg-gradient-to-br from-blue-50 to-purple-50 dark:from-gray-800 dark:to-gray-700 rounded-2xl p-6 border border-blue-100 dark:border-gray-600">
+                    <div class="bg-gradient-to-br from-gray-50 to-purple-50 dark:from-gray-800 dark:to-gray-700 rounded-2xl p-6 border border-gray-100 dark:border-gray-600">
                         <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4 flex items-center">
-                            <svg class="w-6 h-6 mr-2 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="w-6 h-6 mr-2 text-jfast-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
                             </svg>
                             Quick Information

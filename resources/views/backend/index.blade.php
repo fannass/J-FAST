@@ -15,7 +15,7 @@
                 <div class="welcome-background"></div>
                 <div class="welcome-overlay"></div>
                 <div class="card-body text-center text-white py-5 position-relative">
-                    <h1 class="h2 mb-3 fw-bold">@lang("Welcome to JogjaCare Admin Dashboard")</h1>
+                    <h1 class="h2 mb-3 fw-bold">@lang("Welcome to J-FAST Admin Dashboard")</h1>
                     <p class="mb-0 fs-6">@lang("Kelola layanan kesehatan dan pantau aktivitas sistem di Yogyakarta")</p>
                     <small class="d-block mt-2 opacity-75">@lang("Manage medical services and monitor system activities in Yogyakarta")</small>
                 </div>

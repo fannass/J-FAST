@@ -36,7 +36,7 @@
     "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-v4compatibility.woff2"
   },
   "resources/css/app-frontend.css": {
-    "file": "assets/app-frontend-sKbLH85S.css",
+    "file": "assets/app-frontend-BEVUPwax.css",
     "src": "resources/css/app-frontend.css",
     "isEntry": true
   },
@@ -50,7 +50,7 @@
     ]
   },
   "resources/js/app-frontend.js": {
-    "file": "assets/app-frontend-DlJM7zB7.js",
+    "file": "assets/app-frontend-ByJOweAv.js",
     "name": "app-frontend",
     "src": "resources/js/app-frontend.js",
     "isEntry": true,
@@ -59,7 +59,7 @@
     ]
   },
   "resources/sass/app-backend.scss": {
-    "file": "assets/app-backend-C3DFfRTU.css",
+    "file": "assets/app-backend-CM69i1cw.css",
     "src": "resources/sass/app-backend.scss",
     "isEntry": true
   }

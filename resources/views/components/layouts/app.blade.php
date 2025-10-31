@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" dir="{{ language_direction() }}">
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" dir="{{ language_direction() }}" class="dark">
 
 <head>
     <meta charset="utf-8" />

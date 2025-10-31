@@ -1,0 +1,359 @@
+/* J-FAST Brand Colors */
+:root {
+    --jfast-primary: #2B6D59;
+    --jfast-secondary: #3E8E72;
+    --jfast-accent: #A0D9B1;
+    /* neutral background to reduce green tint and avoid clash with primary */
+    --jfast-background-light: #F3F4F6;
+    --jfast-text-dark: #1A3D2E;
+}
+
+/* Primary brand color utilities */
+.bg-jfast-primary {
+    background-color: var(--jfast-primary);
+}
+
+.text-jfast-primary {
+    color: var(--jfast-primary);
+}
+
+.border-jfast-primary {
+    border-color: var(--jfast-primary);
+}
+
+.hover\:bg-jfast-primary:hover {
+    background-color: var(--jfast-primary);
+}
+
+.hover\:text-jfast-primary:hover {
+    color: var(--jfast-primary);
+}
+
+/* Secondary brand color utilities */
+.bg-jfast-secondary {
+    background-color: var(--jfast-secondary);
+}
+
+.text-jfast-secondary {
+    color: var(--jfast-secondary);
+}
+
+.hover\:bg-jfast-secondary:hover {
+    background-color: var(--jfast-secondary);
+}
+
+/* Accent brand color utilities */
+.bg-jfast-accent {
+    background-color: var(--jfast-accent);
+}
+
+.text-jfast-accent {
+    color: var(--jfast-accent);
+}
+
+/* Footer styling */
+.site-footer {
+    background-color: #1A3D2E !important;
+    color: white;
+    border-top: 2px solid #2B6D59 !important;
+}
+
+.site-footer a {
+    color: rgba(255, 255, 255, 0.8);
+    transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+    color: white;
+}
+
+/* Background light utilities */
+.bg-jfast-background-light {
+    background-color: var(--jfast-background-light);
+}
+
+/* Text dark utilities */
+.text-jfast-text-dark {
+    color: var(--jfast-text-dark);
+}
+
+/* Button styles with J-FAST branding */
+.btn-jfast-primary {
+    background-color: var(--jfast-primary);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    transition: all 0.3s ease;
+}
+
+.btn-jfast-primary:hover {
+    background-color: var(--jfast-secondary);
+    transform: translateY(-1px);
+}
+
+/* Navigation active state */
+.nav-active {
+    color: var(--jfast-primary) !important;
+    border-bottom: 2px solid var(--jfast-primary);
+}
+
+/* Replace blue colors with J-FAST primary */
+.text-blue-500 {
+    color: var(--jfast-primary) !important;
+}
+
+.bg-blue-500 {
+    background-color: var(--jfast-primary) !important;
+}
+
+.bg-blue-100 {
+    background-color: var(--jfast-background-light) !important;
+}
+
+.text-blue-800 {
+    color: var(--jfast-primary) !important;
+}
+
+.bg-blue-600 {
+    background-color: var(--jfast-secondary) !important;
+}
+
+.hover\:bg-blue-600:hover {
+    background-color: var(--jfast-secondary) !important;
+}
+
+.border-blue-500 {
+    border-color: var(--jfast-primary) !important;
+}
+
+.hover\:text-blue-500:hover {
+    color: var(--jfast-primary) !important;
+}
+
+.hover\:bg-blue-500:hover {
+    background-color: var(--jfast-primary) !important;
+}
+
+/* Focus states */
+.focus\:ring-blue-500:focus {
+    --tw-ring-color: var(--jfast-primary) !important;
+}
+
+.focus\:border-blue-500:focus {
+    border-color: var(--jfast-primary) !important;
+}
+
+/* Additional blue variants */
+.text-blue-600 {
+    color: var(--jfast-primary) !important;
+}
+
+.bg-blue-800 {
+    background-color: var(--jfast-primary) !important;
+}
+
+.bg-blue-700 {
+    background-color: var(--jfast-primary) !important;
+}
+
+.hover\:bg-blue-700:hover {
+    background-color: var(--jfast-secondary) !important;
+}
+
+.hover\:bg-blue-800:hover {
+    background-color: var(--jfast-secondary) !important;
+}
+
+.dark\:bg-blue-900\/30 {
+    background-color: rgba(43, 109, 89, 0.3) !important;
+}
+
+.dark\:text-blue-300 {
+    color: var(--jfast-accent) !important;
+}
+
+.dark\:bg-blue-800\/30 {
+    background-color: rgba(43, 109, 89, 0.3) !important;
+}
+
+/* Text dark utilities for better contrast */
+.text-jfast-text-dark {
+    color: var(--jfast-text-dark) !important;
+}
+
+/* Dark text on light backgrounds */
+.bg-jfast-background-light .text-jfast-text-dark {
+    color: var(--jfast-text-dark) !important;
+}
+/* 
+Additional styling for J-FAST brand consistency */
+.border-gray-200 {
+    border-color: rgba(43, 109, 89, 0.2) !important;
+}
+
+/* Green theme for success messages */
+.text-green-500 {
+    color: var(--jfast-primary) !important;
+}
+
+.bg-green-500 {
+    background-color: var(--jfast-primary) !important;
+}
+
+.hover\:bg-green-600:hover {
+    background-color: var(--jfast-secondary) !important;
+}
+
+/* Indigo colors to J-FAST */
+.focus\:border-indigo-500:focus {
+    border-color: var(--jfast-primary) !important;
+}
+
+.focus\:ring-indigo-200:focus {
+    --tw-ring-color: rgba(43, 109, 89, 0.2) !important;
+}
+
+/* Force all indigo colors to green */
+[class*="indigo"] {
+    color: var(--jfast-primary) !important;
+}
+
+[class*="bg-indigo"] {
+    background-color: var(--jfast-primary) !important;
+}
+
+[class*="border-indigo"] {
+    border-color: var(--jfast-primary) !important;
+}
+
+.text-indigo-400, .text-indigo-600, .text-indigo-700, .text-indigo-800, .text-indigo-300 {
+    color: var(--jfast-primary) !important;
+}
+
+.border-indigo-400, .border-indigo-600, .border-indigo-700, .border-indigo-300 {
+    border-color: var(--jfast-primary) !important;
+}
+
+.bg-indigo-50, .bg-indigo-100 {
+    background-color: var(--jfast-background-light) !important;
+}
+
+/* Custom button styles */
+.btn-jfast {
+    background-color: var(--jfast-primary);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-jfast:hover {
+    background-color: var(--jfast-secondary);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(43, 109, 89, 0.3);
+}
+
+/* Link colors */
+a {
+    color: var(--jfast-primary);
+}
+
+a:hover {
+    color: var(--jfast-secondary);
+}
+
+/* Additional blue color overrides */
+.text-blue-200 {
+    color: rgba(43, 109, 89, 0.7) !important;
+}
+
+.text-blue-400 {
+    color: var(--jfast-secondary) !important;
+}
+
+.bg-blue-50 {
+    background-color: var(--jfast-accent) !important;
+}
+
+.border-blue-800 {
+    border-color: var(--jfast-primary) !important;
+}
+
+.hover\:bg-blue-50:hover {
+    background-color: var(--jfast-accent) !important;
+}
+
+.hover\:text-blue-600:hover {
+    color: var(--jfast-primary) !important;
+}
+
+/* Social media links */
+.text-blue-600 {
+    color: var(--jfast-primary) !important;
+}
+
+.hover\:text-opacity-75:hover {
+    opacity: 0.75;
+}
+
+/* Team social links */
+.hover\:text-blue-500:hover {
+    color: var(--jfast-primary) !important;
+}
+
+/* Flash messages */
+.dark\:text-blue-400 {
+    color: var(--jfast-secondary) !important;
+}
+
+/* Map marker and location icons */
+.text-blue-200 {
+    color: rgba(230, 244, 239, 0.8) !important;
+}
+
+/* Button variants */
+.text-blue-600 {
+    color: var(--jfast-primary) !important;
+}
+
+.hover\:text-blue-600:hover {
+    color: var(--jfast-primary) !important;
+}
+
+.border-white:hover {
+    background-color: white !important;
+    color: var(--jfast-primary) !important;
+}
+
+/* Override any remaining blue colors */
+*[class*="blue-"] {
+    color: var(--jfast-primary) !important;
+}
+
+*[class*="bg-blue-"] {
+    background-color: var(--jfast-primary) !important;
+}
+
+*[class*="border-blue-"] {
+    border-color: var(--jfast-primary) !important;
+}
+
+/* Colors are now replaced at the Tailwind source level */
+
+/* --------------------------------------------------------------------------
+   Site footer utility
+   Use this class on footer elements to ensure a consistent dark-green
+   background that matches the header, with readable white text.
+   ----------------------------------------------------------------------- */
+.site-footer {
+    background: #1A3D2E !important;
+    color: #ffffff !important;
+    border-top: 2px solid #2B6D59 !important;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.1);
+}
+.site-footer a { color: rgba(255,255,255, 0.95) !important; transition: color 0.2s ease; }
+.site-footer a:hover { color: #ffffff !important; text-decoration: underline; }
+.site-footer .text-muted { color: rgba(255,255,255, 0.85) !important; }
+.site-footer .badge { background-color: rgba(255,255,255, 0.15); color: #ffffff !important; }

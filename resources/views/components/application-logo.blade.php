@@ -1,1 +1,1 @@
-<img src="{{asset('img/JOGJACARE-blue.png')}}" style="height: 60px;">
+<img src="{{asset('img/logo terbaru/newlogo(withtext).png')}}" style="height: 60px;" alt="J-FAST Logo">
